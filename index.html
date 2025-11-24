@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mis Mascotas Favoritas</title>
+
+    <!-- ========================================= -->
+    <!-- Enlace al archivo externo de estilos CSS -->
+    <!-- Aquí se aplicarán los estilos según los puntos de la unidad 2 -->
+    <!-- ========================================= -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========================================= -->
+    <!-- 2.1 Sintaxis y selectores de CSS -->
+    <!-- En este bloque se aplicarán selectores por etiqueta, clase, id, y descendentes -->
+    <!-- Ejemplo: h1, .titulo, #principal, section p -->
+    <!-- ========================================= -->
+    <header id="principal">
+        <h1 class="titulo">Página de Mascotas</h1>
+        <img src="mascotas.jpg" alt="mascotas" width="500px">
+    </header>
+
+    <main>
+        <!-- ========================================= -->
+        <!-- 2.2 Colores, fuentes y fondos -->
+        <!-- A esta sección se le puede aplicar color de fondo, fuente personalizada y color de texto -->
+        <!-- Ejemplo: body {background-color}, font-family, color -->
+        <!-- ========================================= -->
+        <section class="introduccion">
+            <h2>Accede a la información de tu mascota favorita</h2>
+
+            <!-- ========================================= -->
+            <!-- 2.4 Estilos aplicados a listas -->
+            <!-- Aquí puedes cambiar el tipo de viñeta, color o márgenes de la lista -->
+            <!-- Ejemplo: ul {list-style-type: square; color: blue;} -->
+            <!-- ========================================= -->
+            <ul class="lista-mascotas">
+                <li><a href="Animales/Gato.html">Gato</a></li>
+                <li><a href="Animales/Perro.html">Perro</a></li>
+                <li><a href="Animales/Loro.html">Loro</a></li>
+            </ul>
+        </section>
+
+        <!-- ========================================= -->
+        <!-- 2.4 Estilos aplicados a formularios -->
+        <!-- Se puede modificar el color de fondo, bordes de los campos, espaciado, tamaño de texto, etc. -->
+        <!-- ========================================= -->
+        <section class="formulario">
+            <h2>Cuéntanos sobre tu mascota</h2>
+
+            <form action="#" method="post" class="form-contacto">
+                <label for="nombre_mascota">Nombre de la mascota:</label>
+                <input type="text" id="nombre_mascota" name="nombre_mascota">
+
+                <br><br><label for="tipo">Tipo de mascota:</label>
+                <select name="tipo" id="tipo">
+                    <option value="perro">Perro</option> 
+                    <option value="gato">Gato</option> 
+                    <option value="loro">Loro</option>
+                </select>
+
+                <br><br><label for="comentario">¿Qué es lo que más te gusta de tu mascota?</label><br>
+                <textarea id="comentario" rows="4" cols="40"></textarea>
+
+                <br><br>
+                <input type="checkbox" name="suscribir" id="suscribir"> 
+                <label for="suscribir">Suscribirme</label>
+
+                <br><br>
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ========================================= -->
+    <!-- 2.3 Bordes, márgenes y rellenos -->
+    <!-- Se aplicarán desde el CSS a elementos como secciones, botones e imágenes -->
+    <!-- Ejemplo: padding, margin, border, border-radius -->
+    <!-- ========================================= -->
+
+    <footer>
+        <p>© 2025 Mis Mascotas Favoritas - Todos los derechos reservados</p>
+    </footer>
+
+    <!-- ========================================= -->
+    <!-- 2.6 Diseño responsivo -->
+    <!-- Se manejará con media queries desde CSS -->
+    <!-- Ejemplo:
+    @media (max-width: 600px) {
+        body { font-size: 14px; }
+        img { width: 100%; }
+        form { width: 90%; }
+    } -->
+    <!-- ========================================= -->
+</body>
+</html>

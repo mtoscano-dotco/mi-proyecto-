@@ -1,0 +1,115 @@
+/* ========================================= */
+/* 2.1 Sintaxis y selectores de CSS */
+/* Ejemplo de selectores por etiqueta, clase e ID */
+/* ========================================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+}
+
+#principal {
+    text-align: center;
+}
+
+.titulo {
+    color: #4b0082;
+    text-transform: uppercase;
+}
+
+/* ========================================= */
+/* 2.2 Colores, fuentes y fondos */
+/* ========================================= */
+.introduccion {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #0077cc;
+}
+
+/* ========================================= */
+/* 2.3 Bordes, márgenes y rellenos */
+/* ========================================= */
+img {
+    border: 3px solid #4b0082;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+section {
+    margin: 30px;
+    padding: 20px;
+}
+
+/* ========================================= */
+/* 2.4 Estilos aplicados a listas, tablas y formularios */
+/* ========================================= */
+.lista-mascotas li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff6600;
+    text-decoration: underline;
+}
+
+/* Formulario */
+.form-contacto input,
+.form-contacto select,
+.form-contacto textarea {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+    width: 60%;
+}
+
+.btn-enviar {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #45a049;
+}
+
+/* ========================================= */
+/* 2.5 Clases e identificadores */
+/* ========================================= */
+#principal {
+    background-color: #e9d8fd;
+    padding: 20px;
+}
+
+.introduccion {
+    border: 1px solid #ddd;
+}
+
+/* ========================================= */
+/* 2.6 Diseño responsivo */
+/* ========================================= */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+    img {
+        width: 100%;
+        height: auto;
+    }
+    .form-contacto input,
+    .form-contacto select,
+    .form-contacto textarea {
+        width: 90%;
+    }
+}
